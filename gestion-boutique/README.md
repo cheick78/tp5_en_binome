@@ -1,10 +1,16 @@
+Nous avons choisi ce sujet parce que la Data Science est aujourd'hui au cœur de l'intelligence artificielle, du commerce et du développement.
 
 
-\- \*\*Gestion du stock :\*\* Ajouter, voir et suivre les produits de la boutique en temps réel.
 
-\- \*\*Vente simplifiée :\*\* Enregistrer une vente et la quantité en stock diminue automatiquement.
+. Points clés
 
-\- \*\*Alerte stock faible :\*\* Être averti quand un produit est presque fini pour ne pas être en rupture.
 
-\- \*\*Conclusion :\*\* Notre projet permet à un petit boutiquier de gérer son stock simplement, sans papier, et de suivre ses ventes du jour.
+
+\- \*\*Collecte des données :\*\* Rassembler des données venant de différentes sources comme internet, les entreprises ou les réseaux sociaux.
+
+\- \*\*Analyse des données :\*\* Étudier les données pour trouver des informations, des tendances et des problèmes.
+
+\- \*\*Prédiction et aide à la décision :\*\* Utiliser les données pour prévoir l'avenir et aider les entreprises et les gouvernements à décider.
+
+\- \*\*Conclusion :\*\* La Data Science est devenue un outil indispensable dans le monde moderne, car elle transforme les données en connaissances utiles pour tous les domaines.
 
