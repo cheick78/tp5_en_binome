@@ -1,0 +1,15 @@
+La Data Science et son importance dans le monde moderne
+
+Binôme : Cheick Oumar Sidibé & Nom du deuxième étudiant
+
+1. Présentation du sujet
+
+La Data Science, ou science des données, est un domaine qui consiste à collecter, analyser et interpréter des données afin d’obtenir des informations utiles et de faciliter la prise de décision.
+
+Elle utilise plusieurs outils et technologies comme Python, NumPy, Pandas et les statistiques.
+
+Aujourd’hui, la Data Science occupe une place importante dans plusieurs secteurs, notamment la santé, l’agriculture, l’éducation, le commerce et les télécommunications.
+
+Elle permet par exemple de prévoir certaines maladies, d’améliorer les productions agricoles, d’analyser les comportements des clients et de faciliter les décisions des entreprises.
+
+C’est un domaine très important pour le développement technologique et économique.
