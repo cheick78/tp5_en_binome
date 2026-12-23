@@ -1,6 +1,6 @@
 La Data Science et son importance dans le monde moderne
 
-Binôme : Cheick Oumar Sidibé & Nom du deuxième étudiant
+Binôme : Cheick Oumar Sidibé \& Nom du deuxième étudiant
 
 1. Présentation du sujet
 
@@ -21,10 +21,29 @@ Elle permet d'analyser de grandes quantités de données afin de prendre de meil
 
 Elle est utilisée dans plusieurs domaines :
 
-- **Santé :** améliorer les diagnostics et détecter certaines maladies.
-- **Agriculture :** prévoir les récoltes et améliorer la production.
-- **Finance :** détecter les fraudes.
-- **Éducation :** améliorer les méthodes d'apprentissage.
-- **Transport :** optimiser les déplacements.
+* **Santé :** améliorer les diagnostics et détecter certaines maladies.
+* **Agriculture :** prévoir les récoltes et améliorer la production.
+* **Finance :** détecter les fraudes.
+* **Éducation :** améliorer les méthodes d'apprentissage.
+* **Transport :** optimiser les déplacements.
 
 **Conclusion :** La Data Science est devenue un outil indispensable pour l'innovation et le développement du monde moderne.
+
+
+
+Nous avons choisi ce sujet parce que la Data Science est aujourd'hui au cœur de l'intelligence artificielle, du commerce et du développement.
+
+
+
+3\. Points clés
+
+
+
+\- \*\*Collecte des données :\*\* Rassembler des données venant de différentes sources comme internet, les entreprises ou les réseaux sociaux.
+
+\- \*\*Analyse des données :\*\* Étudier les données pour trouver des informations, des tendances et des problèmes.
+
+\- \*\*Prédiction et aide à la décision :\*\* Utiliser les données pour prévoir l'avenir et aider les entreprises et les gouvernements à décider.
+
+\- \*\*Conclusion :\*\* La Data Science est devenue un outil indispensable dans le monde moderne, car elle transforme les données en connaissances utiles pour tous les domaines.
+
