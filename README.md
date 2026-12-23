@@ -58,9 +58,8 @@ La Data Science présente aussi des défis qu’il faut prendre au sérieux :
 
 Bien utilisée, la Data Science reste un véritable outil de **développement**.
 
-&#x20;5. L’avenir de la Data Science
-
-
+&#x20;
+5. L’avenir de la Data Science
 
 La Data Science va continuer à se développer dans les années à venir :
 
@@ -73,4 +72,11 @@ La Data Science va continuer à se développer dans les années à venir :
 \- \*\*Développement en Afrique :\*\* elle peut aider à améliorer la \*\*santé\*\*, l’\*\*agriculture\*\* et l’\*\*éducation\*\*.
 
 \- \*\*Conclusion :\*\* se former à la Data Science, c’est préparer les métiers de \*\*demain\*\*.
+## 6. Les métiers de la Data Science
 
+La Data Science offre plusieurs métiers :
+
+- **Data Analyst :** il **analyse** les données et les présente avec des graphiques.
+- **Data Scientist :** il crée des **modèles** pour faire des prévisions.
+- **Data Engineer :** il **construit** les systèmes qui collectent et stockent les données.
+- **Point commun :** ils travaillent tous avec les données pour aider à **prendre de bonnes décisions**.
