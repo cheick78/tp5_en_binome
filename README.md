@@ -47,13 +47,30 @@ Nous avons choisi ce sujet parce que la Data Science est aujourd'hui au cœur de
 
 \- \*\*Conclusion :\*\* La Data Science est devenue un outil indispensable dans le monde moderne, car elle transforme les données en connaissances utiles pour tous les domaines.
 
- 4. Les défis de la Data Science
+4. Les défis de la Data Science
 
 La Data Science présente aussi des défis qu’il faut prendre au sérieux :
 
-- **La qualité des données :** des données fausses ou incomplètes donnent de mauvais résultats.
-- **La vie privée :** les informations personnelles doivent être **protégées**.
-- **Les compétences :** il faut se former en **programmation** et en **statistiques**.
-- **Les moyens :** il faut des **ordinateurs** adaptés et une bonne **connexion Internet**.
+* **La qualité des données :** des données fausses ou incomplètes donnent de mauvais résultats.
+* **La vie privée :** les informations personnelles doivent être **protégées**.
+* **Les compétences :** il faut se former en **programmation** et en **statistiques**.
+* **Les moyens :** il faut des **ordinateurs** adaptés et une bonne **connexion Internet**.
 
 Bien utilisée, la Data Science reste un véritable outil de **développement**.
+
+&#x20;5. L’avenir de la Data Science
+
+
+
+La Data Science va continuer à se développer dans les années à venir :
+
+
+
+\- \*\*Intelligence artificielle :\*\* les données servent à créer des outils de plus en plus \*\*performants\*\*.
+
+\- \*\*Nouveaux métiers :\*\* les entreprises peuvent recruter des \*\*data analysts\*\*, des \*\*data scientists\*\* et des \*\*data engineers\*\*.
+
+\- \*\*Développement en Afrique :\*\* elle peut aider à améliorer la \*\*santé\*\*, l’\*\*agriculture\*\* et l’\*\*éducation\*\*.
+
+\- \*\*Conclusion :\*\* se former à la Data Science, c’est préparer les métiers de \*\*demain\*\*.
+
