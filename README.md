@@ -13,3 +13,18 @@ Aujourd’hui, la Data Science occupe une place importante dans plusieurs secteu
 Elle permet par exemple de prévoir certaines maladies, d’améliorer les productions agricoles, d’analyser les comportements des clients et de faciliter les décisions des entreprises.
 
 C’est un domaine très important pour le développement technologique et économique.
+
+2.Importance de la Data Science dans le monde
+
+La Data Science joue aujourd'hui un rôle essentiel dans notre société.
+Elle permet d'analyser de grandes quantités de données afin de prendre de meilleures décisions.
+
+Elle est utilisée dans plusieurs domaines :
+
+- **Santé :** améliorer les diagnostics et détecter certaines maladies.
+- **Agriculture :** prévoir les récoltes et améliorer la production.
+- **Finance :** détecter les fraudes.
+- **Éducation :** améliorer les méthodes d'apprentissage.
+- **Transport :** optimiser les déplacements.
+
+**Conclusion :** La Data Science est devenue un outil indispensable pour l'innovation et le développement du monde moderne.
